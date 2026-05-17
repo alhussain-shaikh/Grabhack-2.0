@@ -1,0 +1,13 @@
+Kim Lim
+Senior Backend Engineer, Regional Wallet Platform
+7 years experience
+
+- Led a migration from synchronous wallet transactions to Kafka-based event processing.
+- Designed reconciliation jobs that reduced manual settlement review by 35%.
+- Built Go and PostgreSQL services handling 900K wallet events per day.
+- Mentored 3 engineers and coordinated launch readiness with risk, product, and operations.
+- Improved incident dashboards and reduced payment investigation time by 28%.
+
+Skills: Go, Kafka, PostgreSQL, Redis, Kubernetes, gRPC, Python, PCI-DSS
+Education: B.Sc. Computer Science, National University of Singapore
+

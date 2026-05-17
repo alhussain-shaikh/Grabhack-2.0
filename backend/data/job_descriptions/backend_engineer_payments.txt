@@ -1,0 +1,27 @@
+Job Title: Backend Engineer, Payments Platform
+Role Level: L2 (Early Career)
+Team: Grab Financial Group - Payments Engineering
+Location: Singapore / Bangalore
+Experience Required: 0-2 years in backend engineering
+Tech Stack: Java,Spring Boot,Python,Git,MySQL,REST APIs,SQL
+
+
+Responsibilities:
+- Build and maintain backend services for payment processing workflows.
+- Implement APIs and data services for settlement, reconciliation, and reporting features.
+- Improve service performance, reliability, and observability with guidance from senior engineers.
+- Partner with product, risk, compliance, and operations teams during feature delivery.
+- Contribute to code reviews, testing, and production incident follow-ups.
+
+Requirements:
+- 0-2 years of software engineering experience with backend APIs/services.
+- Strong coding fundamentals in Java or Python.
+- Hands-on experience with relational databases (MySQL or PostgreSQL) and SQL.
+- Familiarity with Git-based development workflows and basic CI/CD practices.
+- Ability to debug production issues and communicate clearly in cross-functional teams.
+
+Nice to Have:
+- Exposure to payments, fintech, or transaction-heavy systems.
+- Familiarity with Spring Boot, Flask/FastAPI, or event-driven architecture concepts.
+- Frontend/mobile exposure (React JS or Flutter) for cross-team collaboration.
+- Open-source contributions, engineering portfolio, or strong coding profile (GitHub/LeetCode).

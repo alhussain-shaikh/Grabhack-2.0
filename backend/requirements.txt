@@ -1,0 +1,15 @@
+fastapi==0.110.0
+uvicorn[standard]==0.27.1
+pydantic==2.6.3
+python-multipart==0.0.9
+pypdf==4.1.0
+pypdfium2==4.30.0
+pytesseract==0.3.10
+Pillow==10.4.0
+openai==1.14.2
+boto3>=1.34.122
+chromadb==0.4.24
+numpy<2
+posthog<3
+pytest==8.0.2
+httpx==0.27.0

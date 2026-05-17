@@ -1,0 +1,24 @@
+Job Title: Product Manager, Merchant Onboarding
+Role Level: L4
+Team: Grab Marketplace Growth - Merchant Experience
+Location: Singapore / Jakarta
+Experience Required: 3+ years in product management for B2B/B2C platforms
+Tech Stack: SQL, Amplitude, Mixpanel, Tableau, Figma, Jira
+
+Responsibilities:
+- Own merchant onboarding journey from signup to first successful transaction.
+- Define roadmap to improve activation, conversion, and merchant retention.
+- Lead cross-functional execution with engineering, design, ops, and partnerships.
+- Run A/B experiments and analyze funnel performance to inform prioritization.
+- Translate business goals into product requirements and measurable KPIs.
+
+Requirements:
+- Strong product sense and ability to solve ambiguous user/business problems.
+- Experience driving end-to-end product launches with measurable impact.
+- Comfort with analytics, experiment design, and dashboard-driven decision making.
+- Excellent stakeholder management and written/verbal communication.
+
+Nice to Have:
+- Marketplace, onboarding, KYC, or payments product experience.
+- Experience in high-growth regional products.
+- Portfolio of product case studies or launch writeups.

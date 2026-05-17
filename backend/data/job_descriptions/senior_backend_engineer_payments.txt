@@ -1,0 +1,25 @@
+Job Title: Senior Backend Engineer, Payments Platform
+Role Level: L4
+Team: Grab Financial Group - Payments Engineering
+Location: Singapore / Bangalore
+Experience Required: 5+ years building high-scale backend systems
+Tech Stack: Go, Python, Kafka, PostgreSQL, Redis, Kubernetes, gRPC, AWS
+
+Responsibilities:
+- Design and own core payment processing services handling high transaction throughput.
+- Build settlement and reconciliation workflows with strong auditability guarantees.
+- Improve payment reliability, latency, and incident response readiness.
+- Partner with risk, compliance, operations, and product for launches.
+- Mentor engineers and drive backend architecture best practices.
+
+Requirements:
+- Strong distributed systems fundamentals and production troubleshooting skills.
+- Hands-on experience in payment, ledger, settlement, or fintech platforms.
+- Proficiency in Go or Python and relational databases (PostgreSQL/MySQL).
+- Experience with event-driven systems (Kafka) and cloud-native deployment.
+- Clear communication in cross-functional environments.
+
+Nice to Have:
+- Fraud detection or risk systems experience.
+- PCI-DSS or regulated-system experience.
+- Open-source contributions or strong engineering blog/portfolio.

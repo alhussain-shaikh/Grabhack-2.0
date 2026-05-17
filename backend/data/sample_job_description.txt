@@ -1,0 +1,18 @@
+Job Title: Sofware Engineer II, Payments Reliability
+Role Level: L2
+Team: Grab Financial Group - Payments Platform
+Location: Singapore
+Experience Required: 1+ years building high-scale backend systems
+Tech Stack: React,Flutter, Kafka, PostgreSQL, Kubernetes, gRPC, Redis, Java , Google Cloud
+
+Responsibilities:
+- Own payment reliability services that process regional transaction events.
+- Design settlement and reconciliation workflows with risk and compliance partners.
+- Improve incident detection, payment investigation time, and operational tooling.
+- Partner with product, operations, and finance stakeholders on launch readiness.
+
+Requirements:
+- Strong distributed systems fundamentals and backend engineering judgment.
+- Experience with payment, ledger, settlement, or financial platform systems.
+- Clear communication with cross-functional teams during incidents and launches.
+

@@ -1,0 +1,14 @@
+.DS_Store
+.env
+.env.example
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+backend/data/aplayer_agent.db
+backend/data/chroma/
+backend/.env
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+

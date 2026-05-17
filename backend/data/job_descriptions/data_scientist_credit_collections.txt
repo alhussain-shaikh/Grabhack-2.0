@@ -1,0 +1,24 @@
+Job Title: Data Scientist, Credit Collections
+Role Level: L4
+Team: GrabFin - Credit Risk & Collections
+Location: Singapore / Remote (APAC)
+Experience Required: 3+ years in applied machine learning and analytics
+Tech Stack: Python, SQL, XGBoost, scikit-learn, Airflow, Spark, Tableau
+
+Responsibilities:
+- Build and deploy models for repayment prediction and collections prioritization.
+- Design customer segmentation and treatment strategies for collections outcomes.
+- Run controlled experiments to optimize contact strategy and recovery rate.
+- Partner with product, collections operations, and risk teams to productionize insights.
+- Monitor model drift, fairness, and regulatory compliance over time.
+
+Requirements:
+- Strong statistics and machine learning fundamentals with practical deployment experience.
+- Proficiency in Python and SQL for large-scale data analysis.
+- Experience with experimentation frameworks and causal impact interpretation.
+- Ability to explain model decisions to non-technical stakeholders.
+
+Nice to Have:
+- Credit risk, lending, collections, or fintech domain experience.
+- Experience with real-time scoring pipelines and feature stores.
+- Kaggle, publications, or public portfolio projects in ML.

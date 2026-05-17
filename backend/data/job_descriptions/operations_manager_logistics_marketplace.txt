@@ -1,0 +1,24 @@
+Job Title: Operations Manager, Logistics Marketplace
+Role Level: M1
+Team: Grab Logistics - Marketplace Operations
+Location: Bangkok / Ho Chi Minh City
+Experience Required: 4+ years in logistics, supply chain, or marketplace operations
+Tech Stack: Excel, SQL, Tableau, Python (basic), WMS/TMS tools
+
+Responsibilities:
+- Own city-level and regional logistics performance (SLA, cost, fulfillment speed).
+- Improve dispatch, routing, and last-mile delivery reliability.
+- Build operating playbooks and lead incident response with cross-functional teams.
+- Manage partner/vendor performance and enforce SLA governance.
+- Use analytics to identify bottlenecks and execute continuous improvement initiatives.
+
+Requirements:
+- Proven operations excellence with measurable KPI improvements.
+- Strong analytical capability with SQL/Excel and dashboard interpretation.
+- Experience managing stakeholders across ops, product, and support.
+- Ability to lead teams in fast-paced, high-volume environments.
+
+Nice to Have:
+- Marketplace or e-commerce logistics domain experience.
+- Lean/Six Sigma process improvement background.
+- Exposure to route optimization and workforce planning models.
